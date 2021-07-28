@@ -1,5 +1,5 @@
 # Prerequisite
-Before you download the code in your esp8266-01 module, you must install the following libraries:
+Before you download the code in your esp8266-01 module, you must install the following libraries in your aduino IDE:
 <ul>
 <li><a href="https://github.com/me-no-dev/ESPAsyncTCP">ESPAsyncTCP</a></li>
 <li>
